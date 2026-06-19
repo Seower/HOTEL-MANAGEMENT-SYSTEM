@@ -63,7 +63,7 @@ A console-based Hotel Management System developed in C++ that allows hotel staff
 
 ## Main Menu
 
-text
+
 1. Manage Rooms
 2. Check-In Room
 3. Available Rooms
